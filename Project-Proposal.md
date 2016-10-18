@@ -1,17 +1,20 @@
-BluDAQ is a bluetooth-enabled environmental monitor and automation system perfect for home or business applications. Monitor any location with a user-friendly application, set alerts, or configure automated tasks. BluDAQ is equipped with several user-configurable onboard relays for controlling 120V AC and DC appliances. A built-in rechargeable battery makes wireless monitoring easy and convenient. 
+##Project Proposal:
 
-Features:
+BluDAQ is a Bluetooth-enabled environmental monitor and automation system perfect for home or business applications. Monitor any location with a user-friendly application, set alerts, or configure automated tasks. BluDAQ is equipped with several user-configurable onboard relays for controlling 120V AC and DC appliances. A built-in rechargeable battery makes wireless monitoring easy and convenient. 
+
+###Features:
 ●	Bluetooth connectivity
 ●	Easy-to-use application for monitoring and automation
 ●	Rechargeable built-in battery
 ●	(2x) User-accessible SPST relays
 ●	Programmable automation tasks
 ●	Sensors:
-○	Motion Sensor
-○	Temperature Sensor
-○	Humidity Sensor
-○	Pressure Sensor
-○	Light Sensor
+
+* ○	Motion Sensor
+* ○	Temperature Sensor
+* ○	Humidity Sensor
+* ○	Pressure Sensor
+* ○	Light Sensor
 
 Project Summary:
 
