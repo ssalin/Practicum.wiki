@@ -3,9 +3,9 @@
 
 ##Practicum Requirements Synopsis:
 
-#Processing Module: ATMega328/P Microcontroller
+###Processing Module: ATMega328/P Microcontroller
 
-#Inputs:
+**Inputs:**
 * Bluetooth (Serial / UART)
 * Push Button
 * Sensor Array (I2C)
@@ -16,7 +16,8 @@
 * PIR Motion Sensor
 * Battery Monitor
 	
-#Outputs / Transducers: 
+
+**Outputs (Transducers):**
 * Bluetooth (Serial / UART)
 * LEDs (Status / Power)
 * SPST Relay
