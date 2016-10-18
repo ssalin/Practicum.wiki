@@ -1,14 +1,14 @@
 ![](https://github.com/ssalin/Practicum/blob/Master/Documentation/Images/BlueDaq-Logo.png)
 
-### Welcome to the ECE411 Practicum wiki!
+# Welcome to the ECE411 Practicum wiki!
 
 ##You can find up-to-date details on the progress of the BluDAQ system.
 
-#Introduction:
+###Introduction:
 
 BluDAQ is a Bluetooth-enabled environmental monitor and automation system perfect for home or business applications.
 
-#Project Team:
+###Project Team:
 This project is maintained by:
 
 Samuel Salin <ssalin@pdx.edu>
