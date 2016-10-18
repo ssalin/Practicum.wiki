@@ -1,9 +1,9 @@
 ## BluDAQ Configuration Proposal:
 
 
-##Practicum Requirements Synopsis:
+###Practicum Requirements Synopsis:
 
-###Processing Module: ATMega328/P Microcontroller
+**Processing Module:** ATMega328/P Microcontroller
 
 **Inputs:**
 * Bluetooth (Serial / UART)
