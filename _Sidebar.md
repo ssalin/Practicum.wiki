@@ -1,1 +1,1 @@
-[Project Home](https://github.com/ssalin/Practicum/wiki/BluDAQ-Project-Wiki)
+[Project Home](https://github.com/ssalin/Practicum/wiki/Project-Home)
