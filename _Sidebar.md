@@ -1,1 +1,1 @@
-[https://github.com/ssalin/Practicum/wiki/Practicum-Wiki](About)
+[Project Home](https://github.com/ssalin/Practicum/wiki/Practicum-Wiki)
