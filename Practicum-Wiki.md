@@ -12,6 +12,9 @@ BluDAQ is a Bluetooth-enabled environmental monitor and automation system perfec
 This project is maintained by:
 
 Samuel Salin <ssalin@pdx.edu>
+
 Arsalan Sabet Sarvestani <arsalan2@pdx.edu>
+
 Jelon Anderson <li4@pdx.edu>
+
 Andy Elliott <andy@pdx.edu>
