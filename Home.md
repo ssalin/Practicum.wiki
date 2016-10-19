@@ -8,7 +8,7 @@
 
 BluDAQ is a Bluetooth-enabled environmental monitor and automation system perfect for home or business applications.
 
-###Project Team:
+###Project Team: (Team 5)
 This project is maintained by:
 
 Samuel Salin <ssalin@pdx.edu>
