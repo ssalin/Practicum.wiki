@@ -19,4 +19,4 @@ Jelon Anderson <li4@pdx.edu>
 
 Andy Elliott <andy@pdx.edu>
 
-Please contact us for further information.
+__Please contact us for further information.
