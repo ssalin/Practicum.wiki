@@ -2,4 +2,6 @@ Quick Links:
 
 [Project Home](https://github.com/ssalin/Practicum/wiki)  
 [Proposal](https://github.com/ssalin/Practicum/wiki/Project-Proposal)  
-[Proposal - Technical Synopsys](https://github.com/ssalin/Practicum/wiki/Project-Proposal#practicum-requirements-synopsis)
+[Proposal - Technical Synopsys](https://github.com/ssalin/Practicum/wiki/Project-Proposal#practicum-requirements-synopsis)   
+[Progress]()
+[Contact]()
