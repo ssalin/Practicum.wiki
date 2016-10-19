@@ -1,6 +1,6 @@
 ## BluDAQ Configuration Proposal:
 
-
+![](https://github.com/ssalin/Practicum/blob/Master/Documentation/Images/BluDAQ%20-%20Block%20Diagram.png)
 ###Practicum Requirements Synopsis:
 
 **Processing Module:** ATMega328/P Microcontroller
