@@ -2,7 +2,6 @@
 
 # Welcome to the ECE411 Practicum wiki
 
-##You can find up-to-date details on the BluDAQ system [here](https://github.com/ssalin/Practicum/wiki/Project-Progress-Updates).
 
 ###Introduction:
 
