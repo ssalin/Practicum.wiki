@@ -1,3 +1,7 @@
-![](https://github.com/ssalin/Practicum/blob/Master/Hardware/schematics/BlueDaq_V1.0_Nov_10th.png)
+##Layout Proposal:   
 
-[Link](https://github.com/ssalin/Practicum/blob/Master/Hardware/schematics/BlueDaq_V1.0.brd) to Eagle layout file.
+![](https://github.com/ssalin/Practicum/blob/Master/Hardware/schematics/Layout%20Proposal.png)
+
+## Current Layout as of November 16th:   
+
+![](https://github.com/ssalin/Practicum/blob/Master/Hardware/schematics/layout_Nov_16.png)
