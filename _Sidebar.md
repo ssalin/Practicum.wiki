@@ -9,3 +9,5 @@ Quick Links:
 [PCB Layout](https://github.com/ssalin/Practicum/wiki/PCB-Layout)   
 [Project Schedule](https://github.com/ssalin/Practicum/wiki/Project-Schedule)    
 [Contact](https://github.com/ssalin/Practicum/wiki#project-team)     
+
+[411 Homework](https://github.com/ssalin/Practicum/wiki/411-Homework-Assignments)    
